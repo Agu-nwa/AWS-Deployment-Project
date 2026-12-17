@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudDesk | IT Service Requests</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">IT SERVICE MANAGEMENT</p>
+      <h1>CloudDesk</h1>
+      <p class="subtitle">A simple view of the service desk queue.</p>
+    </header>
+    <section class="panel">
+      <div class="panel-heading">
+        <h2>Service requests</h2>
+        <button id="refresh">Refresh</button>
+      </div>
+      <p id="message" role="status">Loading requests…</p>
+      <ul id="tickets" class="tickets"></ul>
+    </section>
+    <footer>CloudDesk training workload</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
